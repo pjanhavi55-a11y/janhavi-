@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ErgoSutra - Body & Mind, Aligned.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="your-background-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-content">
+            <img src="your-logo.png" alt="ErgoSutra Logo" class="logo">
+            <h1>Body & Mind, Aligned.</h1>
+            <p>We don't just treat your pain. We reconnect you to the wisdom of your body.</p>
+            <div class="scroll-down">↓</div>
+        </div>
+    </header>
+
+    <section class="content-section bg-beige">
+        <div class="container two-column">
+            <div class="column-text">
+                <h2>The Cycle of "Normal."</h2>
+                <p>The ache you ignore. The stiffness you push through. The recurring pain that has become your unwelcome normal.</p>
+                <p>We've been taught to treat the body as a machine to be fixed, silencing its whispers until they become screams. This creates a cycle of temporary relief and recurring injury, leaving you disconnected from your greatest asset: <strong>your own physical intelligence.</strong></p>
+            </div>
+            <div class="column-image">
+                <img src="person-in-discomfort.jpg" alt="Person feeling discomfort in a modern office">
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section bg-beige">
+        <div class="container text-center">
+            <h2>The Sutra is the Thread That Reconnects.</h2>
+            <p class="intro-text">Our name is our method. It is the sacred union of modern science and timeless wisdom.</p>
+            <div class="two-column philosophy">
+                <div class="column-text">
+                    <h3>ERGO: The Science of the Body</h3>
+                    <p>Our foundation is clinical excellence. Through expert <strong>Physiotherapy</strong>, we diagnose and heal the intricate mechanics of your body. Through the precise science of <strong>Ergonomics</strong>, we redesign your environment to prevent pain before it begins. This is your foundation for recovery.</p>
+                </div>
+                <div class="column-text">
+                    <h3>SUTRA: The Wisdom of Connection</h3>
+                    <p>This is the art of our practice. The "Sutra" is the thread of <strong>hands-on therapy</strong> that realigns you, and the thread of <strong>empowering knowledge</strong> that helps you understand your body's language. We don’t just treat you; we guide you to become the conscious steward of your own well-being.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section bg-cream">
+        <div class="container text-center">
+            <h2>Your Path to Harmony.</h2>
+            <div class="two-column services">
+                <div class="service-item">
+                    <img src="physiotherapy-hands.jpg" alt="Physiotherapist's hands performing manual therapy">
+                    <h3>Physiotherapy</h3>
+                    <p>A hands-on, one-on-one approach to healing. We go beyond symptoms to uncover the root cause of your pain, creating personalized treatment plans that restore function, build strength, and foster lasting recovery.</p>
+                </div>
+                <div class="service-item">
+                    <img src="ergonomic-workspace.jpg" alt="A clean, ergonomic workspace">
+                    <h3>Ergonomic Consulting</h3>
+                    <p>Transform your environment from a source of strain into a sanctuary of support. We analyze your workspace and daily habits to implement intelligent design that prevents injury, enhances focus, and unlocks effortless productivity.</p>
+                </div>
+            </div>
+            <a href="mailto:contact@ergosutra.in" class="cta-button">Discover Our Approach</a>
+        </div>
+    </section>
+
+    <section class="vision">
+        <div class="vision-content">
+            <h2>Our Vision: A Life Unburdened.</h2>
+            <p>Our aim is not just to heal your pain, but to awaken your mind to the profound intelligence of your body. We envision a world where well-being is not a reaction to injury, but a conscious, daily practice.</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <h3>Begin Your Journey.</h3>
+            <p>Ready to move from pain to lasting harmony?<br>Reach out to schedule your consultation.</p>
+            <a href="mailto:contact@ergosutra.in" class="email-link">contact@ergosutra.in</a>
+            <p class="copyright">&copy; 2025 ErgoSutra. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
